@@ -1,1 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estética Alex</title>
+</head>
+<body>
+    <h1>Estética Alex — Citas</h1>
 
+    <label>Servicio:</label>
+    <select id="servicio">
+        <option value="Corte de cabello|30">Corte de cabello (30 min)</option>
+        <option value="Unas|120">Uñas (2 horas)</option>
+        <option value="Tinte|90">Tinte (1h 30m)</option>
+    </select>
+
+    <label>Fecha:</label>
+    <input type="text" id="fecha" value="13/02/2026">
+
+    <label>Hora:</label>
+    <input type="text" id="hora" placeholder="Ej. 10:00">
+
+    <label>Tu nombre:</label>
+    <input type="text" id="nombre" placeholder="Ej. Sofía">
+
+    <label>Teléfono:</label>
+    <input type="tel" id="telefono" placeholder="10 dígitos">
+
+    <button onclick="guardar()">Agendar Cita</button>
+    <ul id="lista"></ul>
+</body>
+</html>
